@@ -1,0 +1,6 @@
+# gerados ao executar os notebooks
+data/
+figuras/
+modelos/
+.ipynb_checkpoints/
+__pycache__/
